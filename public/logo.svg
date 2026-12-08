@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F23A45"/>
+      <stop offset="1" stop-color="#B30E1C"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="100" cy="60" rx="98" ry="58" fill="url(#g)"/>
+  <ellipse cx="100" cy="60" rx="90" ry="50.5" fill="none" stroke="#fff" stroke-width="2.4"/>
+  <text x="30" y="83" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="80" fill="#fff">G</text>
+  <text x="84" y="98" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="88" fill="#fff">I</text>
+  <text x="118" y="96" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="15" fill="#fff">SARL</text>
+</svg>
